@@ -1,0 +1,6 @@
+{
+  "name": "IntoShip UI — Enterprise Component Showcase",
+  "description": "Enterprise web component library and dashboard showcase crafted in the LabelPress Studio design language with Plus Jakarta Sans, DM Sans, JetBrains Mono, and Vermilion Brand accents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
